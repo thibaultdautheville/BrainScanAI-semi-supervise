@@ -18,8 +18,8 @@ Un jeu de 1 506 IRM cérébrales, dont seulement 100 étiquetées par des radiol
 │   ├── raw/mri_dataset_brain_cancer_oc/  #   contenu du zip fourni (avec_labels/{cancer,normal}, sans_label/)
 │   └── processed/                      #   features extraites, labels faibles
 ├── notebooks/
-│   ├── 01_analyse_non_supervisee.ipynb # Livrable 1 : étapes 1 à 3 (exploration, features, clustering)
-│   └── 02_approche_semi_supervisee.ipynb # Livrable 2 : étape 4 (CNN entraîné sur labels faibles puis forts, comparé au supervisé)
+│   ├── Dautheville_Thibault_1_Notebook_112026.ipynb # Livrable 1 : étapes 1 à 3 (exploration, features, clustering)
+│   └── Dautheville_Thibault_2_Notebook_112026.ipynb # Livrable 2 : étape 4 (CNN entraîné sur labels faibles puis forts, comparé au supervisé)
 ├── src/settings.py                     # chemins et constantes (relatifs à la racine du dépôt)
 ├── reports/figures/                    # graphiques produits par les notebooks
 ├── models/                             # NON versionné : poids des CNN entraînés
